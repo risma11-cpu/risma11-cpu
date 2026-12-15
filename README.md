@@ -10,6 +10,11 @@
   </a>
 </p>
 
+<!-- ANIMATED CODING GIRL -->
+<p align="center">
+  <img src="https://raw.githubusercontent.com/risma11-cpu/risma11-cpu/main/assets/coding-girl.svg" width="720" alt="Animated illustration of a girl coding" />
+</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Informatics-2D111A?style=for-the-badge&logo=githubsponsors&logoColor=F3C2CC" />
   <img src="https://img.shields.io/badge/Frontend-B73649?style=for-the-badge&logo=html5&logoColor=FFF4E2" />
